@@ -1,0 +1,33 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'eg.mawja.eq'
+    compileSdk 33
+    buildToolsVersion "33.0.2"
+    defaultConfig {
+        applicationId 'eg.mawja.eq'
+        minSdk 28
+        targetSdk 33
+        versionCode 23
+        versionName '3.1'
+    }
+    testOptions { unitTests.includeAndroidResources = true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies { implementation "androidx.media3:media3-exoplayer:1.1.1" }
+dependencies { implementation "androidx.media3:media3-session:1.1.1" }
+dependencies { implementation "androidx.media3:media3-ui:1.1.1" }
+dependencies { implementation "com.google.android.material:material:1.9.0" }
+dependencies {
+    testImplementation "junit:junit:4.13.2"
+    testImplementation "org.robolectric:robolectric:4.11.1"
+}
+tasks.withType(Test).configureEach {
+    systemProperty "robolectric.dependency.repo.url", "https://repo.maven.apache.org/maven2"
+    if (project.hasProperty("caesarRenderDir")) systemProperty "caesar.renderDir", project.property("caesarRenderDir")
+    maxHeapSize = '510m'
+}
+dependencies { implementation "androidx.drawerlayout:drawerlayout:1.1.1" }

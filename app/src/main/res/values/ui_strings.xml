@@ -1,0 +1,175 @@
+<resources>
+    <string name="ui_000" formatted="false">"Language"</string>
+    <string name="ui_001" formatted="false">"Cancel"</string>
+    <string name="ui_002" formatted="false">"Auto"</string>
+    <string name="ui_003" formatted="false">"Portrait"</string>
+    <string name="ui_004" formatted="false">"Landscape"</string>
+    <string name="ui_005" formatted="false">"Orientation"</string>
+    <string name="ui_006" formatted="false">"Video"</string>
+    <string name="ui_007" formatted="false">"Podcast"</string>
+    <string name="ui_008" formatted="false">"Song"</string>
+    <string name="ui_009" formatted="false">"Equalizer"</string>
+    <string name="ui_010" formatted="false">"Settings"</string>
+    <string name="ui_011" formatted="false">"Brightness changes only in the Player tab, without changing phone settings."</string>
+    <string name="ui_012" formatted="false">"Use phone brightness"</string>
+    <string name="ui_013" formatted="false">"Player"</string>
+    <string name="ui_014" formatted="false">"EQ"</string>
+    <string name="ui_015" formatted="false">"Media output"</string>
+    <string name="ui_016" formatted="false">"Enable equalizer"</string>
+    <string name="ui_017" formatted="false">"Play"</string>
+    <string name="ui_018" formatted="false">"EQ off"</string>
+    <string name="ui_019" formatted="false">"Android could not start the background effect."</string>
+    <string name="ui_020" formatted="false">"Effect intensity"</string>
+    <string name="ui_021" formatted="false">"Effect intensity percent"</string>
+    <string name="ui_022" formatted="false">"Auto for built-in files"</string>
+    <string name="ui_023" formatted="false">"Selects Video for files with video, and Song for audio files. Does not monitor other apps."</string>
+    <string name="ui_024" formatted="false">"Theme and colors"</string>
+    <string name="ui_025" formatted="false">"Clear mode override"</string>
+    <string name="ui_026" formatted="false">"Edit modes"</string>
+    <string name="ui_027" formatted="false">"Edit content mode"</string>
+    <string name="ui_028" formatted="false">"My presets"</string>
+    <string name="ui_029" formatted="false">"Save preset"</string>
+    <string name="ui_030" formatted="false">"Reset bands"</string>
+    <string name="ui_031" formatted="false">"Flat"</string>
+    <string name="ui_032" formatted="false">"Rock"</string>
+    <string name="ui_033" formatted="false">"Pop"</string>
+    <string name="ui_034" formatted="false">"Jazz"</string>
+    <string name="ui_035" formatted="false">"Classical"</string>
+    <string name="ui_036" formatted="false">"Hip-Hop"</string>
+    <string name="ui_037" formatted="false">"Electronic"</string>
+    <string name="ui_038" formatted="false">"Vocal"</string>
+    <string name="ui_039" formatted="false">"Bass Boost"</string>
+    <string name="ui_040" formatted="false">"Treble Boost"</string>
+    <string name="ui_041" formatted="false">"Test my hearing"</string>
+    <string name="ui_042" formatted="false">"About"</string>
+    <string name="ui_043" formatted="false">"Version 3.1 · Player and equalizer\nNo ads, accounts, or network access. EQ in other apps depends on the phone and player."</string>
+    <string name="ui_044" formatted="false">"Done"</string>
+    <string name="ui_045" formatted="false">"ANC on curve"</string>
+    <string name="ui_046" formatted="false">"ANC off curve"</string>
+    <string name="ui_047" formatted="false">"Change ANC on the earbuds first, then tap the matching EQ curve."</string>
+    <string name="ui_048" formatted="false">"Use negative preamp when boosting bands to leave headroom."</string>
+    <string name="ui_049" formatted="false">"The sliders edit the output profile. A content mode can override it. On older Android versions, the output is inferred from connected devices. Analog headphones share one profile. ANC presets change the EQ curve only."</string>
+    <string name="ui_050" formatted="false">"Likely output: "</string>
+    <string name="ui_051" formatted="false">"Manual override"</string>
+    <string name="ui_052" formatted="false">"Built-in file type"</string>
+    <string name="ui_053" formatted="false">"Current mode: Output profile"</string>
+    <string name="ui_054" formatted="false">"Current mode: "</string>
+    <string name="ui_055" formatted="false">"Starting audio effect…"</string>
+    <string name="ui_056" formatted="false">"EQ off · Turn on to apply your settings."</string>
+    <string name="ui_057" formatted="false">"Keep current mode curve"</string>
+    <string name="ui_058" formatted="false">"Copy current output settings"</string>
+    <string name="ui_059" formatted="false">" curve"</string>
+    <string name="ui_060" formatted="false">"Intensity: %d%%"</string>
+    <string name="ui_061" formatted="false">"Mode intensity"</string>
+    <string name="ui_062" formatted="false">"Reset mode"</string>
+    <string name="ui_063" formatted="false">"Dark · "</string>
+    <string name="ui_064" formatted="false">"Light · "</string>
+    <string name="ui_065" formatted="false">"Mint"</string>
+    <string name="ui_066" formatted="false">"Blue"</string>
+    <string name="ui_067" formatted="false">"Violet"</string>
+    <string name="ui_068" formatted="false">"Amber"</string>
+    <string name="ui_069" formatted="false">"Lower volume one step"</string>
+    <string name="ui_070" formatted="false">"Raise volume one step"</string>
+    <string name="ui_071" formatted="false">"Volume"</string>
+    <string name="ui_072" formatted="false">"Android did not change media volume"</string>
+    <string name="ui_073" formatted="false">"Media volume unavailable"</string>
+    <string name="ui_074" formatted="false">"My hearing"</string>
+    <string name="ui_075" formatted="false">"My preset · "</string>
+    <string name="ui_076" formatted="false">"Choose a preset"</string>
+    <string name="ui_077" formatted="false">"Delete saved"</string>
+    <string name="ui_078" formatted="false">"Delete a saved preset"</string>
+    <string name="ui_079" formatted="false">"Delete"</string>
+    <string name="ui_080" formatted="false">"Preset name"</string>
+    <string name="ui_081" formatted="false">"Save current settings"</string>
+    <string name="ui_082" formatted="false">"Enter a name"</string>
+    <string name="ui_083" formatted="false">"Replace"</string>
+    <string name="ui_084" formatted="false">"Save"</string>
+    <string name="ui_085" formatted="false">"Preset saved"</string>
+    <string name="ui_086" formatted="false">"Android\'s file picker is not available."</string>
+    <string name="ui_087" formatted="false">"No readable audio or video files were selected."</string>
+    <string name="ui_088" formatted="false">"This device cannot decode a track in this file. Try a different codec."</string>
+    <string name="ui_089" formatted="false">"Can\'t read this file. Reopen it or try another file."</string>
+    <string name="ui_090" formatted="false">"The file could not be played. Its format might not be supported."</string>
+    <string name="ui_091" formatted="false">"The player couldn\'t open these files."</string>
+    <string name="ui_092" formatted="false">"Selected file"</string>
+    <string name="ui_093" formatted="false">"Android could not start the EQ."</string>
+    <string name="ui_094" formatted="false">"No file open"</string>
+    <string name="ui_095" formatted="false">"Pause"</string>
+    <string name="ui_096" formatted="false">" files"</string>
+    <string name="ui_097" formatted="false">"Open an audio or video file using the folder button."</string>
+    <string name="ui_098" formatted="false">"Turn EQ off"</string>
+    <string name="ui_099" formatted="false">"Turn EQ on"</string>
+    <string name="ui_100" formatted="false">"Starting EQ…"</string>
+    <string name="ui_101" formatted="false">"\nMode: "</string>
+    <string name="ui_102" formatted="false">"Swipe up or down: brightness on the left, volume on the right."</string>
+    <string name="ui_103" formatted="false">"Playback position"</string>
+    <string name="ui_104" formatted="false">"Previous file"</string>
+    <string name="ui_105" formatted="false">"Back 10 seconds"</string>
+    <string name="ui_106" formatted="false">"Forward 10 seconds"</string>
+    <string name="ui_107" formatted="false">"Next file"</string>
+    <string name="ui_108" formatted="false">"Playback speed"</string>
+    <string name="ui_109" formatted="false">"Playback speed  ·  "</string>
+    <string name="ui_110" formatted="false">"Open files"</string>
+    <string name="ui_111" formatted="false">"Open equalizer"</string>
+    <string name="ui_112" formatted="false">"Brightness inside the app"</string>
+    <string name="ui_113" formatted="false">"Media volume"</string>
+    <string name="ui_114" formatted="false">"Brightness · Phone setting"</string>
+    <string name="ui_115" formatted="false">"Brightness  "</string>
+    <string name="ui_116" formatted="false">"Media volume  "</string>
+    <string name="ui_117" formatted="false">"Video track is not supported on this device."</string>
+    <string name="ui_118" formatted="false">"The test stopped because you left this screen."</string>
+    <string name="ui_119" formatted="false">"  /  OPTIONAL"</string>
+    <string name="ui_120" formatted="false">"Start test"</string>
+    <string name="ui_121" formatted="false">"I hear it"</string>
+    <string name="ui_122" formatted="false">"Skip this band"</string>
+    <string name="ui_123" formatted="false">"Back to EQ"</string>
+    <string name="ui_124" formatted="false">"Use headphones in a quiet place. Pause music and set media volume to a low, comfortable level before starting. Keep the volume, headphones and ANC mode the same during the test. Stop if anything feels uncomfortable.\n\nThis compares which pitches you notice with these headphones. It is not a medical hearing test and cannot measure hearing loss. The EQ will turn off for the test; you can turn it back on afterward."</string>
+    <string name="ui_125" formatted="false">"Audio is not available on this device."</string>
+    <string name="ui_126" formatted="false">"Connect one pair of headphones and select it as the media output first."</string>
+    <string name="ui_127" formatted="false">"Use a low, nonzero media volume, around one-third or less. Don\'t raise it to chase a tone."</string>
+    <string name="ui_128" formatted="false">"Another app took over audio. Pause other audio and start again."</string>
+    <string name="ui_129" formatted="false">"Could not reserve audio. Pause other audio and start again."</string>
+    <string name="ui_130" formatted="false">"Could not start test audio on this device."</string>
+    <string name="ui_131" formatted="false">"Media volume changed; start again at a steady low volume."</string>
+    <string name="ui_132" formatted="false">"The audio output changed. Reconnect the headphones and start again."</string>
+    <string name="ui_133" formatted="false">"The test tone was routed to a different output. Select your headphones and try again."</string>
+    <string name="ui_134" formatted="false">"Could not verify the current audio output."</string>
+    <string name="ui_135" formatted="false">"Band %d of %d"</string>
+    <string name="ui_136" formatted="false">"%d Hz\nTap to play a short tone, then choose whether you heard it."</string>
+    <string name="ui_137" formatted="false">"Cancel test"</string>
+    <string name="ui_138" formatted="false">"Playing tone…"</string>
+    <string name="ui_139" formatted="false">"Play quiet tone"</string>
+    <string name="ui_140" formatted="false">"Didn\'t hear it · next band"</string>
+    <string name="ui_141" formatted="false">"Didn\'t hear it · next level"</string>
+    <string name="ui_142" formatted="false">"Listen without changing the volume."</string>
+    <string name="ui_143" formatted="false">"Starts at the quietest step for every band."</string>
+    <string name="ui_144" formatted="false">"This is the loudest step. If you missed it, move on without turning up the volume."</string>
+    <string name="ui_145" formatted="false">"If you heard the tone, tap I hear it."</string>
+    <string name="ui_146" formatted="false">"This phone could not play the test tone. No result was saved."</string>
+    <string name="ui_147" formatted="false">"At least 4 tones need an audible response. No preset was saved. Don\'t raise the volume to finish."</string>
+    <string name="ui_148" formatted="false">"Your EQ suggestion"</string>
+    <string name="ui_149" formatted="false">"This curve nudges harder-to-hear test bands up and easier ones down. It describes this headphone setup, not your hearing health. Changes are limited to +6 / −3 dB; unmeasured bands are left flat."</string>
+    <string name="ui_150" formatted="false">" of 6 pitches heard. You can save the curve without applying it."</string>
+    <string name="ui_151" formatted="false">"Back without saving"</string>
+    <string name="ui_152" formatted="false">"Save My hearing"</string>
+    <string name="ui_153" formatted="false">"Replace My hearing?"</string>
+    <string name="ui_154" formatted="false">"This replaces the saved suggestion for the tested output. It does not change the current EQ."</string>
+    <string name="ui_155" formatted="false">"Keep old preset"</string>
+    <string name="ui_156" formatted="false">"Saved. Choose My hearing in Presets to apply it."</string>
+    <string name="ui_157" formatted="false">"EQ paused: Android did not identify one output."</string>
+    <string name="ui_158" formatted="false">"EQ bypassed · Intensity is 0%."</string>
+    <string name="ui_159" formatted="false">"Effect attached to the built-in player session."</string>
+    <string name="ui_160" formatted="false">"EQ not applied: Android rejected the player session effect."</string>
+    <string name="ui_161" formatted="false">"Effect attached to global mix. Playback may bypass it."</string>
+    <string name="ui_162" formatted="false">"EQ not applied. This output may block it, or no supported player is open."</string>
+    <string name="ui_163" formatted="false">"Effect attached to compatible player sessions only. Other players are not covered."</string>
+    <string name="ui_164" formatted="false">"Equalizer service is running"</string>
+    <string name="ui_165" formatted="false">"Turn off"</string>
+    <string name="ui_166" formatted="false">"Unknown output"</string>
+    <string name="ui_167" formatted="false">"Multiple outputs"</string>
+    <string name="ui_168" formatted="false">"Multiple devices connected"</string>
+    <string name="ui_169" formatted="false">"Phone speaker"</string>
+    <string name="ui_170" formatted="false">"Wired"</string>
+    <string name="ui_171" formatted="false">"Bluetooth"</string>
+    <string name="ui_172" formatted="false">"External"</string>
+</resources>

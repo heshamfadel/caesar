@@ -1,0 +1,27 @@
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#101318</item>
+        <item name="android:statusBarColor">#101318</item>
+        <item name="android:navigationBarColor">#101318</item>
+        <item name="android:colorAccent">#78E4BF</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="LightBase" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#F3F6F8</item>
+        <item name="android:statusBarColor">#F3F6F8</item>
+        <item name="android:navigationBarColor">#F3F6F8</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="DarkMint" parent="AppTheme"><item name="android:colorAccent">#78E4BF</item></style>
+    <style name="DarkBlue" parent="AppTheme"><item name="android:colorAccent">#8DC3FF</item></style>
+    <style name="DarkViolet" parent="AppTheme"><item name="android:colorAccent">#D9B6FF</item></style>
+    <style name="DarkAmber" parent="AppTheme"><item name="android:colorAccent">#FFCD7F</item></style>
+    <style name="LightMint" parent="LightBase"><item name="android:colorAccent">#08644C</item></style>
+    <style name="LightBlue" parent="LightBase"><item name="android:colorAccent">#135CAC</item></style>
+    <style name="LightViolet" parent="LightBase"><item name="android:colorAccent">#7044A0</item></style>
+    <style name="LightAmber" parent="LightBase"><item name="android:colorAccent">#855000</item></style>
+</resources>

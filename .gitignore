@@ -1,0 +1,19 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+
+# Local credentials and exported binaries
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+.env
+.env.*
+*.apk
+*.aab

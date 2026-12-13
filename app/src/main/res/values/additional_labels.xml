@@ -1,0 +1,7 @@
+<resources>
+    <string name="label_preamp">Preamp</string>
+    <string name="label_stop_playback">Stop playback</string>
+    <string name="label_gain_db">Gain in decibels</string>
+    <string name="confirm_delete" formatted="false">Delete %s?</string>
+    <string name="confirm_replace" formatted="false">Replace %s?</string>
+</resources>

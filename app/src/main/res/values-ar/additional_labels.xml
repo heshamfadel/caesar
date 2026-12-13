@@ -1,0 +1,7 @@
+<resources>
+    <string name="label_preamp">الكسب الأولي</string>
+    <string name="label_stop_playback">إيقاف التشغيل</string>
+    <string name="label_gain_db">الكسب بالديسيبل</string>
+    <string name="confirm_delete" formatted="false">حذف %s؟</string>
+    <string name="confirm_replace" formatted="false">استبدال %s؟</string>
+</resources>

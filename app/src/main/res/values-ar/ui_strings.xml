@@ -1,0 +1,175 @@
+<resources>
+    <string name="ui_000" formatted="false">"اللغة"</string>
+    <string name="ui_001" formatted="false">"إلغاء"</string>
+    <string name="ui_002" formatted="false">"تلقائي"</string>
+    <string name="ui_003" formatted="false">"رأسي"</string>
+    <string name="ui_004" formatted="false">"أفقي"</string>
+    <string name="ui_005" formatted="false">"اتجاه الفيديو"</string>
+    <string name="ui_006" formatted="false">"فيديو"</string>
+    <string name="ui_007" formatted="false">"بودكاست"</string>
+    <string name="ui_008" formatted="false">"أغنية"</string>
+    <string name="ui_009" formatted="false">"معادل الصوت"</string>
+    <string name="ui_010" formatted="false">"الإعدادات"</string>
+    <string name="ui_011" formatted="false">"سطوع الشاشة بيتغير في تبويب المشغّل بس، من غير تغيير إعدادات الموبايل."</string>
+    <string name="ui_012" formatted="false">"استخدم سطوع الموبايل"</string>
+    <string name="ui_013" formatted="false">"المشغّل"</string>
+    <string name="ui_014" formatted="false">"المعادل"</string>
+    <string name="ui_015" formatted="false">"مخرج الصوت"</string>
+    <string name="ui_016" formatted="false">"تشغيل المعادل"</string>
+    <string name="ui_017" formatted="false">"تشغيل"</string>
+    <string name="ui_018" formatted="false">"المعادل متوقف"</string>
+    <string name="ui_019" formatted="false">"أندرويد ما قدرش يشغّل المؤثر في الخلفية."</string>
+    <string name="ui_020" formatted="false">"قوة التأثير"</string>
+    <string name="ui_021" formatted="false">"نسبة قوة التأثير"</string>
+    <string name="ui_022" formatted="false">"تلقائي للملفات داخل المشغّل"</string>
+    <string name="ui_023" formatted="false">"يختار وضع فيديو للملف اللي فيه فيديو، وأغنية لملف الصوت. مش بيتابع التطبيقات التانية."</string>
+    <string name="ui_024" formatted="false">"الألوان والمظهر"</string>
+    <string name="ui_025" formatted="false">"إلغاء اختيار الوضع"</string>
+    <string name="ui_026" formatted="false">"تعديل الأوضاع"</string>
+    <string name="ui_027" formatted="false">"تعديل وضع المحتوى"</string>
+    <string name="ui_028" formatted="false">"إعداداتي"</string>
+    <string name="ui_029" formatted="false">"حفظ إعداد"</string>
+    <string name="ui_030" formatted="false">"إعادة ضبط الترددات"</string>
+    <string name="ui_031" formatted="false">"مسطح"</string>
+    <string name="ui_032" formatted="false">"روك"</string>
+    <string name="ui_033" formatted="false">"بوب"</string>
+    <string name="ui_034" formatted="false">"جاز"</string>
+    <string name="ui_035" formatted="false">"كلاسيك"</string>
+    <string name="ui_036" formatted="false">"هيب هوب"</string>
+    <string name="ui_037" formatted="false">"إلكتروني"</string>
+    <string name="ui_038" formatted="false">"صوت غنائي"</string>
+    <string name="ui_039" formatted="false">"جهير"</string>
+    <string name="ui_040" formatted="false">"حدة"</string>
+    <string name="ui_041" formatted="false">"اختبار السمع"</string>
+    <string name="ui_042" formatted="false">"عن التطبيق"</string>
+    <string name="ui_043" formatted="false">"الإصدار 3.1 · مشغّل ومعادل صوت\nبدون إعلانات أو حساب أو اتصال بالإنترنت. تأثير الصوت خارج المشغّل يعتمد على الموبايل والتطبيق."</string>
+    <string name="ui_044" formatted="false">"تم"</string>
+    <string name="ui_045" formatted="false">"منحنى العزل شغّال"</string>
+    <string name="ui_046" formatted="false">"منحنى العزل مقفول"</string>
+    <string name="ui_047" formatted="false">"غيّر وضع العزل من السماعة الأول، وبعدها اختار المنحنى المطابق."</string>
+    <string name="ui_048" formatted="false">"قلّل الـPreamp لو زوّدت الترددات عشان الصوت مايشوّهش."</string>
+    <string name="ui_049" formatted="false">"الشرائط بتعدل إعداد المخرج. وضع المحتوى ممكن يغطي عليه. في أندرويد القديم المخرج تقديري، والسماعات السلك العادية بتشترك في إعداد. إعدادات ANC بتغير المنحنى بس."</string>
+    <string name="ui_050" formatted="false">"المخرج المحتمل: "</string>
+    <string name="ui_051" formatted="false">"اختيار يدوي"</string>
+    <string name="ui_052" formatted="false">"حسب نوع الملف"</string>
+    <string name="ui_053" formatted="false">"الوضع الحالي: إعداد مخرج الصوت"</string>
+    <string name="ui_054" formatted="false">"الوضع الحالي: "</string>
+    <string name="ui_055" formatted="false">"جاري تشغيل المؤثر…"</string>
+    <string name="ui_056" formatted="false">"المعادل متوقف. شغّله لتطبيق الإعدادات."</string>
+    <string name="ui_057" formatted="false">"احتفظ بالمنحنى الحالي"</string>
+    <string name="ui_058" formatted="false">"انسخ إعداد المخرج الحالي"</string>
+    <string name="ui_059" formatted="false">" · المنحنى"</string>
+    <string name="ui_060" formatted="false">"قوة التأثير: %d%%"</string>
+    <string name="ui_061" formatted="false">"قوة الوضع"</string>
+    <string name="ui_062" formatted="false">"إعادة ضبط الوضع"</string>
+    <string name="ui_063" formatted="false">"داكن · "</string>
+    <string name="ui_064" formatted="false">"فاتح · "</string>
+    <string name="ui_065" formatted="false">"نعناعي"</string>
+    <string name="ui_066" formatted="false">"أزرق"</string>
+    <string name="ui_067" formatted="false">"بنفسجي"</string>
+    <string name="ui_068" formatted="false">"كهرماني"</string>
+    <string name="ui_069" formatted="false">"خفض الصوت درجة"</string>
+    <string name="ui_070" formatted="false">"رفع الصوت درجة"</string>
+    <string name="ui_071" formatted="false">"مستوى الصوت"</string>
+    <string name="ui_072" formatted="false">"أندرويد ما قدرش يغيّر صوت الوسائط"</string>
+    <string name="ui_073" formatted="false">"مستوى الصوت غير متاح"</string>
+    <string name="ui_074" formatted="false">"سمعي"</string>
+    <string name="ui_075" formatted="false">"إعدادي · "</string>
+    <string name="ui_076" formatted="false">"اختيار إعداد"</string>
+    <string name="ui_077" formatted="false">"حذف إعداد"</string>
+    <string name="ui_078" formatted="false">"حذف إعداد محفوظ"</string>
+    <string name="ui_079" formatted="false">"حذف"</string>
+    <string name="ui_080" formatted="false">"اسم الإعداد"</string>
+    <string name="ui_081" formatted="false">"حفظ الإعداد الحالي"</string>
+    <string name="ui_082" formatted="false">"اكتب اسم"</string>
+    <string name="ui_083" formatted="false">"استبدال"</string>
+    <string name="ui_084" formatted="false">"حفظ"</string>
+    <string name="ui_085" formatted="false">"تم حفظ الإعداد"</string>
+    <string name="ui_086" formatted="false">"منتقي الملفات مش متاح."</string>
+    <string name="ui_087" formatted="false">"مفيش ملفات صوت أو فيديو قابلة للقراءة في الاختيار."</string>
+    <string name="ui_088" formatted="false">"الموبايل مش قادر يفك ترميز الملف ده. جرّب ملف بترميز مختلف."</string>
+    <string name="ui_089" formatted="false">"مش قادر أقرأ الملف ده. افتحه تاني أو جرّب ملف تاني."</string>
+    <string name="ui_090" formatted="false">"الملف ما اشتغلش. ممكن صيغته تكون غير مدعومة."</string>
+    <string name="ui_091" formatted="false">"المشغّل ما قدرش يفتح الملفات دي."</string>
+    <string name="ui_092" formatted="false">"الملف المختار"</string>
+    <string name="ui_093" formatted="false">"أندرويد ما قدرش يشغّل المعادل."</string>
+    <string name="ui_094" formatted="false">"مافيش ملف مفتوح"</string>
+    <string name="ui_095" formatted="false">"إيقاف مؤقت"</string>
+    <string name="ui_096" formatted="false">" ملفات"</string>
+    <string name="ui_097" formatted="false">"افتح ملف صوت أو فيديو من زر المجلد."</string>
+    <string name="ui_098" formatted="false">"إيقاف المعادل"</string>
+    <string name="ui_099" formatted="false">"تشغيل المعادل"</string>
+    <string name="ui_100" formatted="false">"جاري تشغيل المعادل…"</string>
+    <string name="ui_101" formatted="false">"\nالوضع: "</string>
+    <string name="ui_102" formatted="false">"اسحب لفوق أو لتحت: السطوع شمال، والصوت يمين"</string>
+    <string name="ui_103" formatted="false">"وقت التشغيل"</string>
+    <string name="ui_104" formatted="false">"الملف السابق"</string>
+    <string name="ui_105" formatted="false">"رجوع 10 ثواني"</string>
+    <string name="ui_106" formatted="false">"تقديم 10 ثواني"</string>
+    <string name="ui_107" formatted="false">"الملف التالي"</string>
+    <string name="ui_108" formatted="false">"سرعة التشغيل"</string>
+    <string name="ui_109" formatted="false">"سرعة التشغيل  ·  "</string>
+    <string name="ui_110" formatted="false">"فتح ملفات"</string>
+    <string name="ui_111" formatted="false">"فتح المعادل"</string>
+    <string name="ui_112" formatted="false">"سطوع الشاشة داخل التطبيق"</string>
+    <string name="ui_113" formatted="false">"مستوى صوت الوسائط"</string>
+    <string name="ui_114" formatted="false">"السطوع · إعداد الموبايل"</string>
+    <string name="ui_115" formatted="false">"السطوع  "</string>
+    <string name="ui_116" formatted="false">"صوت الوسائط  "</string>
+    <string name="ui_117" formatted="false">"الموبايل مش بيدعم مسار الفيديو ده."</string>
+    <string name="ui_118" formatted="false">"الاختبار وقف لأنك خرجت من الشاشة."</string>
+    <string name="ui_119" formatted="false">"  /  اختياري"</string>
+    <string name="ui_120" formatted="false">"ابدأ الاختبار"</string>
+    <string name="ui_121" formatted="false">"سمعت النغمة"</string>
+    <string name="ui_122" formatted="false">"تخطّي التردد ده"</string>
+    <string name="ui_123" formatted="false">"ارجع للمعادل"</string>
+    <string name="ui_124" formatted="false">"استخدم سماعة في مكان هادي. وقّف الموسيقى واضبط صوت الميديا على مستوى منخفض ومريح قبل ما تبدأ. خلّي الصوت والسماعة ووضع العزل زي ما هم أثناء الاختبار. وقّف فورًا لو الصوت ضايقك.\n\nده بيقارن الترددات اللي بتسمعها بالسماعة دي. مش اختبار سمع طبي ومش بيقيس فقدان السمع. المعادل هيقف أثناء الاختبار، وتقدر تشغّله بعده."</string>
+    <string name="ui_125" formatted="false">"الصوت غير متاح على الجهاز ده."</string>
+    <string name="ui_126" formatted="false">"وصل سماعة واحدة واختارها كمخرج صوت الوسائط الأول."</string>
+    <string name="ui_127" formatted="false">"خلّي صوت الوسائط منخفض لكن مش مكتوم، حوالي تلت المستوى أو أقل. ما تعلّيش الصوت عشان تسمع نغمة."</string>
+    <string name="ui_128" formatted="false">"تطبيق تاني أخد التحكم في الصوت. وقّف الصوت التاني وابدأ من جديد."</string>
+    <string name="ui_129" formatted="false">"ما قدرناش نستخدم الصوت للاختبار. وقّف أي صوت تاني وابدأ من جديد."</string>
+    <string name="ui_130" formatted="false">"ما قدرناش نشغّل صوت الاختبار على الجهاز ده."</string>
+    <string name="ui_131" formatted="false">"صوت الوسائط اتغير. ابدأ تاني على مستوى منخفض وثابت."</string>
+    <string name="ui_132" formatted="false">"مخرج الصوت اتغير. وصل السماعة وابدأ من جديد."</string>
+    <string name="ui_133" formatted="false">"النغمة اتوجهت لمخرج تاني. اختار سماعتك وجرّب تاني."</string>
+    <string name="ui_134" formatted="false">"ما قدرناش نتأكد من مخرج الصوت الحالي."</string>
+    <string name="ui_135" formatted="false">"التردد %d من %d"</string>
+    <string name="ui_136" formatted="false">"%d Hz\nاضغط لتشغيل نغمة قصيرة، وبعدها اختار إذا سمعتها."</string>
+    <string name="ui_137" formatted="false">"إلغاء الاختبار"</string>
+    <string name="ui_138" formatted="false">"النغمة شغالة…"</string>
+    <string name="ui_139" formatted="false">"شغّل نغمة خافتة"</string>
+    <string name="ui_140" formatted="false">"ما سمعتش · التردد التالي"</string>
+    <string name="ui_141" formatted="false">"ما سمعتش · الدرجة التالية"</string>
+    <string name="ui_142" formatted="false">"اسمع من غير ما تغيّر مستوى الصوت."</string>
+    <string name="ui_143" formatted="false">"كل تردد بيبدأ بأخفض درجة."</string>
+    <string name="ui_144" formatted="false">"دي أعلى درجة للاختبار. لو ما سمعتهاش، عدّيها من غير ما تعلّي صوت الجهاز."</string>
+    <string name="ui_145" formatted="false">"لو سمعت النغمة، اضغط على سمعت النغمة."</string>
+    <string name="ui_146" formatted="false">"الموبايل ما قدرش يشغّل النغمة. مفيش نتيجة اتحفظت."</string>
+    <string name="ui_147" formatted="false">"لازم تسمع ٤ ترددات على الأقل. مفيش إعداد اتحفظ. ما تعلّيش الصوت عشان تكمل."</string>
+    <string name="ui_148" formatted="false">"إعداد المعادل المقترح"</string>
+    <string name="ui_149" formatted="false">"المنحنى بيرفع الترددات الأصعب في السمع وبيخفّض الأسهل شوية. ده خاص بالسماعة والإعداد الحالي، مش تشخيص للسمع. الحد +6 / −3 dB، والترددات اللي ما اتقاستش بتفضل من غير تعديل."</string>
+    <string name="ui_150" formatted="false">" من ٦ ترددات اتسمعوا. تقدر تحفظ المنحنى من غير تطبيقه."</string>
+    <string name="ui_151" formatted="false">"رجوع من غير حفظ"</string>
+    <string name="ui_152" formatted="false">"حفظ إعداد سمعي"</string>
+    <string name="ui_153" formatted="false">"استبدال إعداد سمعي؟"</string>
+    <string name="ui_154" formatted="false">"ده بيستبدل الإعداد المقترح للمخرج اللي جرّبته، من غير ما يغيّر المعادل الحالي."</string>
+    <string name="ui_155" formatted="false">"احتفظ بالإعداد القديم"</string>
+    <string name="ui_156" formatted="false">"اتحفظ. اختار سمعي من الإعدادات عشان تطبقه."</string>
+    <string name="ui_157" formatted="false">"المعادل متوقف مؤقتًا: أندرويد ما حددش مخرج واحد."</string>
+    <string name="ui_158" formatted="false">"المعادل مش مطبّق · القوة 0%."</string>
+    <string name="ui_159" formatted="false">"المؤثر مربوط بجلسة الصوت بتاعة المشغّل الداخلي."</string>
+    <string name="ui_160" formatted="false">"المعادل مش مطبّق: أندرويد رفض المؤثر على جلسة المشغّل."</string>
+    <string name="ui_161" formatted="false">"المؤثر مربوط بالصوت العام، لكن بعض المشغلات ممكن تتخطّاه."</string>
+    <string name="ui_162" formatted="false">"المعادل مش مطبّق. ممكن المخرج يمنعه أو مفيش مشغّل مدعوم شغال."</string>
+    <string name="ui_163" formatted="false">"المؤثر مربوط بجلسات المشغلات المتوافقة بس."</string>
+    <string name="ui_164" formatted="false">"خدمة المعادل شغالة"</string>
+    <string name="ui_165" formatted="false">"إيقاف"</string>
+    <string name="ui_166" formatted="false">"مخرج غير معروف"</string>
+    <string name="ui_167" formatted="false">"أكتر من مخرج"</string>
+    <string name="ui_168" formatted="false">"أكتر من جهاز متصل"</string>
+    <string name="ui_169" formatted="false">"سماعة الموبايل"</string>
+    <string name="ui_170" formatted="false">"سماعة سلك"</string>
+    <string name="ui_171" formatted="false">"بلوتوث"</string>
+    <string name="ui_172" formatted="false">"مخرج خارجي"</string>
+</resources>
